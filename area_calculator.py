@@ -1,3 +1,7 @@
+# READ THIS BEFORE RUNNING THIS CODE
+# Make sure you have "prompt_toolkit" installed
+# To install it do "pip install prompt_toolkit"
+
 import math as m
 from prompt_toolkit import prompt
 
